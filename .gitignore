@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# VS Code (jos et halua jakaa asetuksia)
+.vscode/
+
+# Ympäristömuuttujat ja salaisuudet
+.env
+.env.*
+
+# Lokit
+*.log
